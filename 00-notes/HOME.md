@@ -4,4 +4,4 @@ Welcome to my ai-portfolio wiki!
 - [AI Engineer Roadmap](https://roadmap.sh/ai-engineer)
 
 ## Obsidian recommendations:
-- [[OBSIDIAN]]
+- [[OBSIDIAN|Obsidian setup]]
