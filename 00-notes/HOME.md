@@ -10,6 +10,6 @@ Welcome to my ai-portfolio wiki!
 - [GitHub - Hannibal046/Awesome-LLM: Awesome-LLM: a curated list of Large Language Model](https://github.com/Hannibal046/Awesome-LLM)
 - [GitHub - e2b-dev/awesome-ai-agents: A list of AI autonomous agents](https://github.com/e2b-dev/awesome-ai-agents)
 - [GitHub - Eurus-Holmes/Awesome-Multimodal-Research: A curated list of Multimodal Related Research.](https://github.com/Eurus-Holmes/Awesome-Multimodal-Research)
-
+- [GitHub - Eurus-Holmes/Awesome-Multimodal-Research: A curated list of Multimodal Related Research.](https://github.com/Eurus-Holmes/Awesome-Multimodal-Research)
 ## Obsidian recommendations:
 - [[OBSIDIAN|Obsidian setup]]
