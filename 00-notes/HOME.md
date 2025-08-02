@@ -12,4 +12,4 @@ Welcome to my ai-portfolio wiki!
 - [GitHub - Eurus-Holmes/Awesome-Multimodal-Research: A curated list of Multimodal Related Research.](https://github.com/Eurus-Holmes/Awesome-Multimodal-Research)
 - [GitHub - Eurus-Holmes/Awesome-Multimodal-Research: A curated list of Multimodal Related Research.](https://github.com/Eurus-Holmes/Awesome-Multimodal-Research)
 ## Obsidian recommendations:
-- [[OBSIDIAN|Obsidian setup]]
+- [[OBSIDIAN]]
